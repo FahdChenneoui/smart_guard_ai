@@ -1,16 +1,33 @@
-# smart_guard_ai
+Safari AI - README
+Safari AI is a high-performance mobile application built with Flutter that leverages Machine Learning to provide advanced visual analysis tools.
 
-A new Flutter project.
+🚀 Key Features
+* Object Identification: Uses Google ML Kit to detect objects with real-time confidence scores.
 
-## Getting Started
+* OCR Scanner: Extract text from images using high-accuracy optical character recognition.
 
-This project is a starting point for a Flutter application.
+* History Tracking: Automatically saves scans to Cloud Firestore and images to Cloudinary via HistoryService.
 
-A few resources to get you started if this is your first Flutter project:
+* Dynamic Theme & Localization: Supports Dark/Light modes and English, French, and Arabic languages through a SettingsProvider.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* User Management: Secure authentication and profile management using Firebase Auth.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🛠️ Technical Stack
+* Frontend: Flutter (Dart).
+
+* AI Engine: Google ML Kit Vision API.
+
+* Backend: Firebase (Authentication & Firestore).
+
+* Image Hosting: Cloudinary.
+
+* State Management: Provider.
+
+📁 Project Structure
+* lib/screens/: UI components like ObjectDetectionScreen and HomeScreen.
+
+* lib/services/: Logic for authentication and history management.
+
+* lib/providers/: Global state for app settings and themes.
+
+* lib/models/: Data structures for the application.
