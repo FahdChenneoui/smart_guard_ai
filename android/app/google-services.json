@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214224358057",
+    "project_id": "fir-auth-b943c",
+    "storage_bucket": "fir-auth-b943c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214224358057:android:9417d0c80596e4534777b8",
+        "android_client_info": {
+          "package_name": "com.example.smart_guard_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhwLgJX15-JDL8T7H6g_YZiAiL3DL0hts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
